@@ -1,0 +1,122 @@
+.fb-report-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 34, 25, 0.55);
+  backdrop-filter: blur(4px);
+  display: grid;
+  place-items: center;
+  z-index: 1200;
+  padding: 20px;
+}
+
+.fb-report-modal {
+  width: 100%;
+  max-width: 460px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 24px 60px rgba(15, 34, 25, 0.28);
+  border: 1px solid #e1ebe4;
+}
+
+.fb-report-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.fb-report-eyebrow {
+  display: block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #b45309;
+}
+
+.fb-report-head h3 {
+  margin: 4px 0 0;
+  font-size: 19px;
+  color: #163b2c;
+}
+
+.fb-report-close {
+  border: 1px solid #d9e5dd;
+  background: #f6faf7;
+  color: #163b2c;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+.fb-report-sub {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: #5c7065;
+}
+
+.fb-report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fb-report-form label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1b4332;
+}
+
+.fb-report-form select,
+.fb-report-form textarea {
+  border: 1px solid #d3e1d8;
+  border-radius: 11px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #163b2c;
+}
+
+.fb-report-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fb-report-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.fb-report-cancel {
+  border: 1px solid #d4e2d8;
+  background: #ffffff;
+  color: #163b2c;
+  border-radius: 10px;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fb-report-submit {
+  border: 0;
+  background: #b91c1c;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 9px 18px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fb-report-submit:disabled {
+  opacity: 0.65;
+}

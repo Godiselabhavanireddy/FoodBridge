@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:8080/api/auth/register
+description: ""
+url: http://localhost:8080/api/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"fullName\": \"Akshaya\",\r
+
+    \    \"email\": \"ammulu@example.com\",\r
+
+    \    \"password\": \"FoodBridge@123\",\r
+
+    \    \"phone\": \"9876543210\",\r
+
+    \    \"role\": \"DONOR\"\r
+
+    }"
+order: 1000

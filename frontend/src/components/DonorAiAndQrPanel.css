@@ -1,0 +1,250 @@
+.donor-ai-stack,
+.donor-qr-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.donor-ai-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.donor-ai-head h2 {
+  margin: 4px 0;
+  font-size: 20px;
+  color: #132a1e;
+}
+
+.donor-ai-head p {
+  margin: 0;
+  color: #5b7265;
+  font-size: 13px;
+}
+
+.donor-ai-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.donor-ai-source.is-real {
+  background: #dff5e8;
+  color: #0e6036;
+}
+
+.donor-ai-source.is-base {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.donor-ai-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.donor-ai-kpi {
+  background: #f6faf7;
+  border: 1px solid #dfece4;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.donor-ai-kpi span {
+  display: block;
+  font-size: 12px;
+  color: #5b7265;
+}
+
+.donor-ai-kpi strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 18px;
+  color: #14492e;
+}
+
+.donor-ai-cats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.donor-ai-cat-chip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 11px;
+  border: 1px solid #e1ede5;
+  background: #ffffff;
+}
+
+.donor-ai-cat-chip strong {
+  display: block;
+  font-size: 13px;
+  color: #153425;
+}
+
+.donor-ai-cat-chip small {
+  font-size: 11px;
+  color: #677d71;
+}
+
+.donor-ai-cat-chip span {
+  font-weight: 700;
+  color: #197447;
+  font-size: 13px;
+}
+
+.donor-ai-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #78350f;
+  font-size: 12px;
+}
+
+.donor-ai-select {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #cfe0d6;
+  font-size: 13px;
+  background: #ffffff;
+}
+
+.donor-match-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.donor-match-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e2eee7;
+  background: #fbfdfb;
+}
+
+.donor-match-rank {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #1a6e43;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.donor-match-info {
+  flex: 1;
+}
+
+.donor-match-info strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #132a1e;
+}
+
+.donor-match-info small {
+  color: #5b7265;
+  font-size: 12px;
+}
+
+.donor-verified-pill {
+  font-size: 11px;
+  color: #0e6036;
+  background: #d8f5e5;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.donor-match-score {
+  text-align: right;
+}
+
+.donor-match-score strong {
+  display: block;
+  font-size: 18px;
+  color: #14633b;
+}
+
+.donor-match-score small {
+  font-size: 11px;
+  color: #6b8075;
+}
+
+.donor-qr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.donor-qr-box {
+  border: 1px solid #ddeae2;
+  border-radius: 14px;
+  padding: 14px;
+  background: #f9fcfa;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.donor-qr-box-head h3 {
+  margin: 4px 0 2px;
+  font-size: 16px;
+  color: #132a1e;
+}
+
+.donor-qr-box-head small {
+  color: #5b7265;
+  font-size: 12px;
+}
+
+.donor-qr-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.donor-qr-tag.ngo {
+  background: #dff5e8;
+  color: #0e6036;
+}
+
+.donor-qr-tag.req {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+@media (max-width: 768px) {
+  .donor-ai-kpis {
+    grid-template-columns: 1fr;
+  }
+}
